@@ -1,2 +1,1 @@
-Welcome to the gigi wiki!
 One aspect of technology that has had a great impact on society is how it affects learning. It’s made learning more interactive and collaborative, this helps people better engage with the material that they are learning and have trouble with. Another way technology has impacted society is through communication, how we talk and communicate with one another worldwide.
