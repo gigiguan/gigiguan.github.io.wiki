@@ -1,7 +1,6 @@
 # Number Sorter
 ## [Create Task Video](https://youtu.be/v8RZpsUFwvw)
 ## [Code](https://github.com/christinlee367/n225_FireEradicatorsTheSequel/blob/main/createtask/numsort.py)
-## [Plan](https://github.com/christinlee367/n225_FireEradicatorsTheSequel/wiki/NGC-Create-Task-Plan)
 3a.
 i. The overall purpose of the program is to sort user-inputted numbers in ascending order or descending order.
 
