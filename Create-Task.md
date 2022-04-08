@@ -15,7 +15,7 @@ i.
 ii. 
 ![image](https://user-images.githubusercontent.com/89219495/155937108-e6ffaf59-ef5e-4931-89c3-58b5e91c3db0.png)
 
-The data contained in the “list” represent integers that the user inputted. It makes sorting the integers from smallest to biggest or biggest to smallest much easier because it allows the numbers to compare with adjacent numbers and exchanges those that are out of order. With every pass, the largest or smallest integers bubbles up to the end of the list depending on if the array is to be sorted in ascending or descending order. 
+The data contained in the “array” represent integers that the user inputted. It makes sorting the integers from smallest to biggest or biggest to smallest much easier because it allows the numbers to compare with adjacent numbers and exchanges those that are out of order. With every pass, the largest or smallest integers bubbles up to the end of the list depending on if the array is to be sorted in ascending or descending order. 
 
 
 3c.
